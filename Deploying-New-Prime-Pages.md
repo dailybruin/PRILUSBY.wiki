@@ -26,4 +26,7 @@ index.html and page-data.json files need to be uploaded to s3 bucket for:
 
 ### Kerchoff got stuck fetching large files from gdrive and lacked functionality to cancel the fetching when stuck (Fall 2022)
 Handled by internal tools team.  
-### P
+
+### Prod being different from dev (Fall 2022)
+An article is missing a section in prod but the whole article shows up find in dev. Prod being different from dev should be a rare occurrence in PRILUSBY, but may have to do with build scripts?  
+*Currently going over the AML near the section where the article got cut off. 
