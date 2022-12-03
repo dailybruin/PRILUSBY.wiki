@@ -29,4 +29,7 @@ Handled by internal tools team.
 
 ### Prod being different from dev (Fall 2022)
 An article is missing a section in prod but the whole article shows up find in dev. Prod being different from dev should be a rare occurrence in PRILUSBY, but may have to do with build scripts?  
-*Currently going over the AML near the section where the article got cut off. 
+**Believed Cause**: Combination of aml issues and incomplete deploy. All index file uploads need to be accompanied with runtime webpack/styling files, and vice versa.  
+
+### 'issu' (embedded magazine on the site) isn't working
+Currently under investigation.  
